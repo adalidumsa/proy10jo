@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen Final - Danzas</title>
+    <link rel="stylesheet" href="../css/estilo1.css">
+</head>
+<body>
+    <div class="container">
+        <header class="box header-box">
+            <h1>Examen de Adalid Quispe Huayhua</h1>
+        </header>
+
+        <div class="box banner-box">
+            <div class="banner-placeholder">
+                <img src="../imags/paisaje.jpg" alt="">
+                <h2>Paisaje de La Paz</h2>
+                <p>Ciudad de los Cielos y el Illimani</p>
+            </div>
+        </div>
+
+        <main class="box content-box">
+            <h2>5. Danzas Folclóricas y Registro</h2>
+            <p>La Paz destaca internacionalmente por danzas como la Morenada, Caporales, Waka Wakas y Kullawada.</p>
+            
+            <fieldset class="form-container">
+                <legend>Registro para el Elenco de Danza</legend>
+                <form id="danzaForm">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" placeholder="Ej. Adalid Quispe Huayhua" required>
+
+                    <label for="danza">Selecciona una Danza:</label>
+                    <select id="danza" required>
+                        <option value="">--Seleccionar--</option>
+                        <option value="Morenada">Morenada</option>
+                        <option value="Caporales">Caporales</option>
+                        <option value="Kullawada">Kullawada</option>
+                        <option value="Otro">Otro</option>
+                    </select>
+
+                    <button type="submit">Enviar Registro</button>
+                </form>
+            </fieldset>
+        </main>
+
+        <nav class="box menu-box">
+            <h3>Menú de Navegación</h3>
+            <ul class="nav-links">
+                <li><a href="../index.html">Bienvenida</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="personajes.html">Personajes</a></li>
+                <li><a href="platos.html">Platos Típicos</a></li>
+                <li><a href="danzas.html" class="active">Danzas</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <script>
+        document.getElementById('danzaForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            let nombre = document.getElementById('nombre').value;
+            let danza = document.getElementById('danza').value;
+            
+            alert('¡Registro Exitoso!\nNombre: ' + nombre + '\nDanza elegida: ' + danza);
+        });
+    </script>
+</body>
+</html>
